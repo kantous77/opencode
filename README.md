@@ -1,0 +1,2 @@
+# opencode
+Opencode dev
